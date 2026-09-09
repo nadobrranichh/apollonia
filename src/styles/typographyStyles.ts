@@ -1,5 +1,9 @@
 import { type Theme } from "@mui/material/styles";
 
+export const secondaryFont = {
+  fontFamily: "Montserrat, Arial",
+};
+
 export const pageTitleStyle = {
   fontWeight: 500,
   fontSize: "2.5rem",
@@ -9,7 +13,7 @@ export const pageTitleStyle = {
 };
 
 export const captionStyles = {
-  fontFamily: "Poppins, Arial",
+  ...secondaryFont,
   fontStyle: "normal",
   fontSize: "0.7rem",
   color: (theme: Theme) =>
@@ -17,18 +21,14 @@ export const captionStyles = {
 };
 
 export const servicePriceStyles = {
+  ...secondaryFont,
   textAlign: "end",
   color: (theme: Theme) =>
     theme.palette.mode === "light" ? "secondary.dark" : "secondary.light",
   fontWeight: "bold",
-  fontFamily: "Poppins, Arial",
 };
 
 export const descriptionStyles = {
   fontSize: "1rem",
   fontStyle: "italic",
-};
-
-export const secondaryFont = {
-  fontFamily: "Poppins, Arial",
 };
