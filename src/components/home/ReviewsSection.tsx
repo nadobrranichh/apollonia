@@ -8,6 +8,7 @@ import { reviewsList } from "../../lists/reviewsList";
 import FormatQuoteIcon from "@mui/icons-material/FormatQuote";
 import { SectionBox } from "../SectionBox";
 import { useTranslation } from "react-i18next";
+import { secondaryFont } from "../../styles/typographyStyles";
 
 export default function ReviewsSection() {
   const { t } = useTranslation();
@@ -86,7 +87,7 @@ export default function ReviewsSection() {
               <Typography
                 variant="body2"
                 sx={{
-                  fontFamily: "Poppins, Arial",
+                  ...secondaryFont,
                   color: (theme) => theme.palette.grey[600],
                 }}
               >

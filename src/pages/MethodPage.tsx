@@ -1,7 +1,11 @@
 import { Box, Card, Divider, Stack, Typography } from "@mui/material";
 import ImageBox from "../components/ImageBox";
 import FounderImg from "../assets/IMG_2779-s.jpg";
-import { captionStyles, descriptionStyles } from "../styles/typographyStyles";
+import {
+  captionStyles,
+  descriptionStyles,
+  secondaryFont,
+} from "../styles/typographyStyles";
 import { materialsList } from "../lists/materialsList";
 import RoomImg from "../assets/IMG_2777-s.jpg";
 import FormatQuoteIcon from "@mui/icons-material/FormatQuote";
@@ -40,7 +44,7 @@ export default function MethodPage() {
                 {t("method.hero.titleSpan")}
               </Box>
             </Typography>
-            <Typography variant="body2" sx={{ fontFamily: "Poppins,Arial" }}>
+            <Typography variant="body2" sx={secondaryFont}>
               {t("method.hero.subtitle")}
             </Typography>
           </Stack>
@@ -139,7 +143,7 @@ export default function MethodPage() {
             <Typography variant={smallHeadingVariant}>
               {t("method.materials.title")}
             </Typography>
-            <Typography variant="body2" sx={{ fontFamily: "Poppins,Arial" }}>
+            <Typography variant="body2" sx={secondaryFont}>
               {t("method.materials.subtitle")}
             </Typography>
           </Box>
@@ -192,13 +196,13 @@ export default function MethodPage() {
               <Typography variant={smallHeadingVariant}>
                 {t("method.biography.title")}
               </Typography>
-              <Typography variant="body2" sx={{ fontFamily: "Poppins, Arial" }}>
+              <Typography variant="body2" sx={secondaryFont}>
                 {t("method.biography.text.paragraph1")}
               </Typography>
-              <Typography variant="body2" sx={{ fontFamily: "Poppins, Arial" }}>
+              <Typography variant="body2" sx={secondaryFont}>
                 {t("method.biography.text.paragraph2")}
               </Typography>
-              <Typography variant="body2" sx={{ fontFamily: "Poppins, Arial" }}>
+              <Typography variant="body2" sx={secondaryFont}>
                 {t("method.biography.text.paragraph3")}
               </Typography>
             </Stack>
@@ -214,11 +218,7 @@ export default function MethodPage() {
                     </Typography>
                     <Typography
                       variant="body2"
-                      sx={{
-                        ...descriptionStyles,
-                        fontFamily: "Poppins,Arial",
-                        color: "primary.main",
-                      }}
+                      sx={{ ...descriptionStyles, ...secondaryFont }}
                     >
                       {b.value}
                     </Typography>
@@ -287,7 +287,7 @@ export default function MethodPage() {
               <Typography variant={smallHeadingVariant}>
                 {t("method.cta.title")}
               </Typography>
-              <Typography variant="body2" sx={{ fontFamily: "Poppins, Arial" }}>
+              <Typography variant="body2" sx={secondaryFont}>
                 {t("method.cta.description")}
               </Typography>
             </Stack>

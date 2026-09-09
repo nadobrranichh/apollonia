@@ -1,7 +1,7 @@
 import { Box, Divider, Link, Typography } from "@mui/material";
 import { Link as RouterLink } from "react-router-dom";
 import ImageBox from "./ImageBox";
-import { descriptionStyles } from "../styles/typographyStyles";
+import { descriptionStyles, secondaryFont } from "../styles/typographyStyles";
 import { MotionCard } from "../motion/components";
 import { fade } from "../motion/variants";
 import type { TreatmentCardProps } from "../types";
@@ -67,7 +67,7 @@ export default function TreatmentCard({
       <Divider sx={{ marginTop: "auto" }} />
       <Box sx={{ display: "flex", justifyContent: "space-between" }}>
         {time ? (
-          <Typography variant="body2" sx={{ fontFamily: "Poppins, Arial" }}>
+          <Typography variant="body2" sx={secondaryFont}>
             ${price}{" "}
             <Box
               component="span"
@@ -80,7 +80,7 @@ export default function TreatmentCard({
             </Box>
           </Typography>
         ) : (
-          <Typography variant="body2" sx={{ fontFamily: "Poppins, Arial" }}>
+          <Typography variant="body2" sx={secondaryFont}>
             {price}
           </Typography>
         )}

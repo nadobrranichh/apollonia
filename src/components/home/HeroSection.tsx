@@ -7,6 +7,7 @@ import { Link as RouterLink } from "react-router-dom";
 import MotionButton from "../../motion/components/MotionButton";
 import { fade } from "../../motion/variants";
 import { useTranslation } from "react-i18next";
+import { secondaryFont } from "../../styles/typographyStyles";
 
 export default function HeroSection() {
   const mainHeadingVariant = useResponsiveHeadingVariant("main");
@@ -58,8 +59,10 @@ export default function HeroSection() {
       >
         <Typography
           sx={{
-            fontStyle: "italic",
+            // fontStyle: "italic",
             marginBottom: "1rem",
+            ...secondaryFont,
+            fontSize: "1.4rem",
           }}
         >
           {t("home.hero.subtitle")}
@@ -112,7 +115,7 @@ export default function HeroSection() {
             >
               {m.number}
             </Typography>
-            <Typography variant="body2" sx={{ fontFamily: "Poppins, Arial" }}>
+            <Typography variant="body2" sx={secondaryFont}>
               {m.description}
             </Typography>
           </Box>

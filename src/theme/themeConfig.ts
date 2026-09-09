@@ -1,6 +1,7 @@
 import { createTheme } from "@mui/material";
 import type { Components, PaletteOptions } from "@mui/material/styles";
 import { type Theme } from "@mui/material/styles";
+import { secondaryFont } from "../styles/typographyStyles";
 
 const componentsOverrides: Components<Theme> = {
   MuiCard: {
@@ -26,7 +27,7 @@ const componentsOverrides: Components<Theme> = {
         borderRadius: "1rem",
         padding: "0.5rem 1.5rem",
         fontSize: "1.1rem",
-        fontFamily: "Poppins, Arial",
+        fontFamily: "Montserrat, Arial",
         fontStyle: "normal",
         textTransform: "none",
         cursor: "pointer",
@@ -52,7 +53,7 @@ const componentsOverrides: Components<Theme> = {
       root: ({ theme }) => ({
         borderRadius: "1rem",
         fontSize: "1rem",
-        fontFamily: "Poppins, Arial",
+        ...secondaryFont,
         "& .MuiOutlinedInput-notchedOutline": {
           borderColor: theme.palette.grey[300],
         },
@@ -144,7 +145,7 @@ const headingBase = {
 };
 
 const typographyOverrides = {
-  fontFamily: "Playfair Display, Poppins, Arial",
+  fontFamily: "Playfair Display, Montserrat, Arial",
   heading: {
     fontWeight: "bold",
   },
@@ -171,7 +172,6 @@ const typographyOverrides = {
   },
   body1: {
     fontSize: "1.3rem",
-    fontStyle: "italic",
   },
   body2: {
     fontSize: "1.1rem",

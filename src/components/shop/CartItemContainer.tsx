@@ -9,6 +9,8 @@ import RemoveIcon from "@mui/icons-material/Remove";
 import CloseIcon from "@mui/icons-material/Close";
 import { MotionCard } from "../../motion/components";
 import { fade } from "../../motion/variants";
+import { subtleHoverScale } from "../../motion/value-presets";
+import { secondaryFont } from "../../styles/typographyStyles";
 
 export default function CartItemContainer({ item }: { item: CartItem }) {
   const { updateQuantity, removeItem } = useCartStore();
@@ -26,6 +28,7 @@ export default function CartItemContainer({ item }: { item: CartItem }) {
   return (
     <MotionCard
       variants={fade()}
+      whileHover={subtleHoverScale}
       layout
       exit={{ y: -30, opacity: 0 }}
       sx={{ position: "relative", padding: "0.75rem" }}
@@ -58,7 +61,7 @@ export default function CartItemContainer({ item }: { item: CartItem }) {
         <Stack spacing={1} sx={{ width: "100%" }}>
           <Typography sx={{ fontWeight: "bold" }}>{item.title}</Typography>
 
-          <Typography variant="body2" sx={{ fontFamily: "Poppins, Arial" }}>
+          <Typography variant="body2" sx={secondaryFont}>
             ${Math.round((item.price_in_cents / 100) * rate) * item.quantity}{" "}
             {currency}{" "}
             {item.quantity > 1 &&
@@ -80,7 +83,7 @@ export default function CartItemContainer({ item }: { item: CartItem }) {
             >
               <RemoveIcon />
             </IconButton>
-            <Typography variant="body2" sx={{ fontFamily: "Poppins, Arial" }}>
+            <Typography variant="body2" sx={secondaryFont}>
               {item.quantity}
             </Typography>
             <IconButton

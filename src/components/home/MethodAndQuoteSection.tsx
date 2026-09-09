@@ -10,6 +10,7 @@ import { fade } from "../../motion/variants.ts";
 import MotionButton from "../../motion/components/MotionButton.tsx";
 import { useMethodTexts } from "../../hooks/useMethodTexts.ts";
 import { useTranslation } from "react-i18next";
+import { secondaryFont } from "../../styles/typographyStyles.ts";
 
 export default function MethodSection() {
   const headingVariant = useResponsiveHeadingVariant();
@@ -80,7 +81,7 @@ export default function MethodSection() {
               <Typography
                 sx={{
                   textTransform: "uppercase",
-                  fontFamily: "Poppins, Arial",
+                  ...secondaryFont,
                   alignSelf: "end",
                   color: (theme) => theme.palette.grey[500],
                 }}
@@ -137,7 +138,7 @@ export default function MethodSection() {
             variant="body2"
             sx={{
               textTransform: "uppercase",
-              fontFamily: "Poppins, Arial",
+              ...secondaryFont,
               fontWeight: "bold",
             }}
           >
@@ -146,7 +147,7 @@ export default function MethodSection() {
           <Typography
             variant="body2"
             sx={{
-              fontFamily: "Poppins, Arial",
+              ...secondaryFont,
               color: (theme) => theme.palette.grey[600],
             }}
           >

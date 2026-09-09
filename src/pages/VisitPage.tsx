@@ -2,7 +2,7 @@ import { Box, Typography, Link, type Theme, Stack } from "@mui/material";
 import { Link as RouterLink } from "react-router-dom";
 import { SectionBox } from "../components/SectionBox";
 import { useResponsiveHeadingVariant } from "../hooks/useResponsiveHeadingVariant";
-import { captionStyles } from "../styles/typographyStyles";
+import { captionStyles, secondaryFont } from "../styles/typographyStyles";
 import { MotionBox } from "../motion/components";
 import { fade } from "../motion/variants";
 import MotionStack from "../motion/components/MotionStack";
@@ -26,7 +26,7 @@ const subtextStyles = {
   fontSize: "0.7rem",
   textTransform: "uppercase",
   color: (theme: Theme) => theme.palette.grey[500],
-  fontFamily: "Poppins, Arial",
+  ...secondaryFont,
 };
 
 export default function LocationPage() {
