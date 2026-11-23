@@ -1,4 +1,6 @@
-import WhiteningImg from "../assets/regular-whitening-teeth.png";
+import WhiteningImg from "../assets/whitening-img.png";
+import LesionsRemovalImg from "../assets/lesions-removal.png";
+import TeethCleaningImg from "../assets/teeth-cleaning.png";
 import SwarovskiCrystalsImg from "../assets/tooth-gems.png";
 import GoldenToothGemsImg from "../assets/golden-tooth-gems.png";
 import WhiteningTrayImg from "../assets/whitening-tray-cropped.png";
@@ -6,8 +8,8 @@ import SportsguardImg from "../assets/sportsguard.png";
 
 export const treatmentsAssets = [
   { id: 1, imageSrc: WhiteningImg },
-  { id: 2, imageSrc: WhiteningImg },
-  { id: 3, imageSrc: WhiteningImg },
+  { id: 2, imageSrc: TeethCleaningImg },
+  { id: 3, imageSrc: LesionsRemovalImg },
 ];
 
 export const accesoriesAssets = [

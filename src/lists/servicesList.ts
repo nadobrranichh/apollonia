@@ -1,4 +1,4 @@
-import RegularWhiteningTeethImg from "../assets/regular-whitening-teeth.png";
+import WhiteningImg from "../assets/whitening-img.png";
 import WhiteningTrayImg from "../assets/whitening-tray-cropped.png";
 import SportsguardImg from "../assets/sportsguard.png";
 import type { ServiceItem } from "../types/listsTypes";
@@ -21,7 +21,7 @@ export const servicesList: ServiceItem[] = [
     i18nKey: "services.painlessTeethWhiteningTreatment",
     price: import.meta.env
       .VITE_SERVICE_PAINLESS_TEETH_WHITENING_TREATMENT_PRICE,
-    image: RegularWhiteningTeethImg,
+    image: WhiteningImg,
     imageStyles: {
       position: "absolute",
       width: { xs: "3.8rem", md: "4.5rem" },
