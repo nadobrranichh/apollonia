@@ -15,7 +15,7 @@
       "title2": "&",
       "titleSpan2": "braver",
       "title3": "smile.",
-      "subtitle": "Apollonia is a small Toronto practice devoted to painless teeth whitening and quiet, sensitivity‑conscious dentistry — invented by Nataliia, refined over six years, performed in a room the colour of a Roman dusk.",
+      "subtitle": "Apollonia Dental Care is a small Toronto practice devoted to painless teeth whitening and sensitivity-conscious preventative dentistry - refined over seven years by Nataliia - Registered Dental Hygienist.",
       "buttons": {
         "browse": "Browse treatments",
         "visit": "Visit us"
@@ -27,11 +27,11 @@
         "description": "5-star reviews across Google & Instagram"
       },
       {
-        "number": "8-20",
+        "number": "8-12",
         "description": "shades whiter in a single session"
       },
       {
-        "number": "6+",
+        "number": "7+",
         "description": "years perfecting our craft"
       },
       {
@@ -42,12 +42,12 @@
     "method": {
       "title": "Whitening without the",
       "titleSpan": "flinch.",
-      "subtitle": "Most whitening relies on high-strength peroxide. Ours pairs red-light therapy with gum sealantsand hydroxyapatite to brighten teeth with minimal sensitivity.",
+      "subtitle": "Most whitening methods are long and painful. Ours pairs red light therapy, fluoride, hydroxyapatite and only 30 mins of active whitening in order to prevent sensitivity and harm to enamel.",
       "steps": "Here's how it works:",
       "button": "Read the full method"
     },
     "quote": {
-      "text": "I trained on patients who could feel everything. I wouldn't put a single client through that — so I built a protocol that doesn't ask them to.",
+      "text": "Over the years, I’ve worked with nearly every teeth whitening system available, and none of them gave my clients both beautiful results and zero sensitivity. So I had to create my own: Painless Whitening.",
       "name": "Nataliia Shchepaniak",
       "position": "Founder, Lead Hygienist"
     },
@@ -202,34 +202,24 @@
       "title": "The treatment, step by step:",
       "steps": [
         {
-          "title": "Diagnostic shade reading",
+          "title": "Shade check & consultation",
           "description": "We read your enamel against the VITA classical scale. A target is set in writing.",
           "duration": "5 MIN"
         },
         {
-          "title": "Gum protection & isolation",
+          "title": "Gum protection & enamel strengthening",
           "description": "A light-cure resin protects every millimetre of soft tissue.",
-          "duration": "10 MIN"
+          "duration": "20 MIN"
         },
         {
-          "title": "First LED whitening pass",
-          "description": "First fifteen minutes under the blue-red dual lamp at clinical strength.",
-          "duration": "15 MIN"
+          "title": "LED + red light active whitening",
+          "description": "LED light activates the whitening gel, while infrared light gently warms and reduces sensitivity.",
+          "duration": "30 MIN"
         },
         {
-          "title": "Red-light recovery interval",
-          "description": "Red-light only. Enamel rehydrates; tissue calms; you breathe.",
-          "duration": "10 MIN"
-        },
-        {
-          "title": "Second LED whitening pass",
-          "description": "Second pass, same strength. This is where the bulk of the shift happens.",
-          "duration": "15 MIN"
-        },
-        {
-          "title": "Hydroxyapatite reseal & polish",
+          "title": "Fluoride varnish application",
           "description": "A remineralising gel locks the new shade in. We re-read your VITA card.",
-          "duration": "15 MIN"
+          "duration": "2 MIN"
         }
       ]
     },
