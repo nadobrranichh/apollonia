@@ -88,7 +88,8 @@ export default function Footer() {
               display: "grid",
               float: "right",
               gridTemplateColumns: {
-                xs: "repeat(3, minmax(0, 2.5rem))",
+                xs: "repeat(2,1fr)",
+                sm: "repeat(3,1fr)",
                 md: "repeat(4,1fr)",
               },
               gap: { xs: "0.5rem", md: "1rem" },

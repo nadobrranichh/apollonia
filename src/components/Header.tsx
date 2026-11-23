@@ -11,7 +11,6 @@ import {
 } from "@mui/material";
 import ShoppingCartIcon from "@mui/icons-material/ShoppingCart";
 import { Link as RouterLink } from "react-router-dom";
-import ApolloniaLogo from "../assets/logo-dark.png";
 import { pagesList } from "../lists/pagesList";
 import { useLocation } from "react-router-dom";
 import ImageBox from "./ImageBox";
@@ -23,6 +22,7 @@ import MenuIcon from "@mui/icons-material/Menu";
 import LightModeIcon from "@mui/icons-material/LightMode";
 import DarkModeIcon from "@mui/icons-material/DarkMode";
 import { useActiveThemeStore } from "../store/active-theme-store";
+import ApolloniaLogo from "/favicon.png";
 
 export default function Header() {
   const { t } = useTranslation();
@@ -79,11 +79,15 @@ export default function Header() {
         height: "6rem",
       }}
     >
-      <Link sx={{ height: "70%" }} component={RouterLink} to="/">
+      <Link
+        sx={{ height: "70%", display: "flex", alignItems: "center" }}
+        component={RouterLink}
+        to="/"
+      >
         <ImageBox
           src={ApolloniaLogo}
           alt="logo"
-          height="100%"
+          height="90%"
           sx={{ marginRight: { xs: 0, md: "1rem" } }}
         />
       </Link>

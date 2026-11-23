@@ -6,6 +6,7 @@ import { MotionCard } from "../motion/components";
 import { fade } from "../motion/variants";
 import type { TreatmentCardProps } from "../types";
 import { useTranslation } from "react-i18next";
+import { subtleHoverScale } from "../motion/value-presets";
 
 export default function TreatmentCard({
   imageSrc,
@@ -18,6 +19,7 @@ export default function TreatmentCard({
   return (
     <MotionCard
       variants={fade({ yStart: -20 })}
+      whileHover={subtleHoverScale}
       sx={{
         maxWidth: "30rem",
         height: "100%",

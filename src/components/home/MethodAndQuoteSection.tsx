@@ -57,6 +57,7 @@ export default function MethodSection() {
               sx={{
                 display: "flex",
                 justifyContent: "space-between",
+                alignItems: "center",
                 backgroundColor: "background.default",
                 paddingY: "0.5rem",
               }}
@@ -82,7 +83,7 @@ export default function MethodSection() {
                 sx={{
                   textTransform: "uppercase",
                   ...secondaryFont,
-                  alignSelf: "end",
+                  flexShrink: 0,
                   color: (theme) => theme.palette.grey[500],
                 }}
                 variant="body2"
@@ -97,7 +98,14 @@ export default function MethodSection() {
         </MotionButton>
       </Box>
 
-      <Stack spacing={4} sx={{ alignItems: "center", position: "relative" }}>
+      <Stack
+        spacing={4}
+        sx={{
+          alignItems: "center",
+          position: "relative",
+          mb: { xs: "10rem", sm: 0 },
+        }}
+      >
         <ImageBox
           src={FounderImg}
           sx={{
@@ -109,8 +117,8 @@ export default function MethodSection() {
         />
         <Card
           sx={{
-            position: { xs: "relative", md: "absolute" },
-            top: { md: "70%" },
+            position: "absolute",
+            top: "70%",
             left: { md: "4rem" },
             width: { xs: "100%", lg: "90%" },
             rotate: "-1deg",

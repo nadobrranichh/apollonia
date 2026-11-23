@@ -9,6 +9,7 @@ import ShopItemControls from "../components/shop/ShopItemControls";
 import ArrowBackIosIcon from "@mui/icons-material/ArrowBackIos";
 import { useTranslation } from "react-i18next";
 import MarkdownRenderer from "../components/MarkdownRenderer";
+import { SectionBox } from "../components/SectionBox";
 
 export default function ShopItemPage() {
   const { t } = useTranslation();
@@ -27,7 +28,7 @@ export default function ShopItemPage() {
   }, [item]);
 
   return (
-    <Box component="main" sx={{ padding: "3rem 1.8rem" }}>
+    <SectionBox component="main" sx={{ padding: "3rem 1.8rem" }}>
       <Link component={RouterLink} to="/shop" sx={{ textDecoration: "none" }}>
         <ArrowBackIosIcon sx={{ fontSize: "1rem" }} />
         {t("shopitem.backToShop")}
@@ -43,19 +44,19 @@ export default function ShopItemPage() {
         >
           <Box sx={{ marginBottom: "1rem" }}>
             <ProductImagesContainer imageUrls={item.image_urls || []} />
+            <ShopItemControls item={item} />
+          </Box>
+          <Box>
             <Typography
               variant="h4"
               sx={{ textAlign: "center", marginY: "1rem" }}
             >
               {item.title}
             </Typography>
-            <ShopItemControls item={item} />
-          </Box>
-          <Box>
             <MarkdownRenderer>{item.description}</MarkdownRenderer>
           </Box>
         </Box>
       )}
-    </Box>
+    </SectionBox>
   );
 }

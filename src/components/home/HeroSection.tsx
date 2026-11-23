@@ -97,7 +97,7 @@ export default function HeroSection() {
       <Box
         sx={{
           display: "grid",
-          gridTemplateColumns: { xs: "1fr 1fr", md: "1fr 1fr 1fr 1fr" },
+          gridTemplateColumns: { xs: "50% 50%", md: "repeat(4,1fr)" },
           gap: "1px",
           backgroundColor: (theme) => theme.palette.grey[300],
           borderTop: (theme) => `1px solid ${theme.palette.grey[300]}`,
@@ -107,7 +107,10 @@ export default function HeroSection() {
         {metricsList.map((m) => (
           <Box
             key={m.number}
-            sx={{ padding: "2rem", backgroundColor: "background.default" }}
+            sx={{
+              padding: "2rem",
+              backgroundColor: "background.default",
+            }}
           >
             <Typography
               variant={metricsHeadingVariant}

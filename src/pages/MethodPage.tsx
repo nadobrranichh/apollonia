@@ -19,6 +19,7 @@ import { fade } from "../motion/variants";
 import MotionButton from "../motion/components/MotionButton";
 import { useTranslation } from "react-i18next";
 import { useMethodTexts } from "../hooks/useMethodTexts";
+import { subtleHoverScale } from "../motion/value-presets";
 
 export default function MethodPage() {
   const headingVariant = useResponsiveHeadingVariant();
@@ -104,7 +105,7 @@ export default function MethodPage() {
               gridTemplateColumns: {
                 xs: "1fr",
                 sm: "1fr 1fr",
-                lg: "repeat(3,1fr)",
+                lg: "repeat(4,1fr)",
               },
               gap: "2rem",
             }}
@@ -158,6 +159,7 @@ export default function MethodPage() {
             {materialsList.map((m, i) => (
               <MotionStack
                 spacing={1}
+                whileHover={subtleHoverScale}
                 key={m.id}
                 sx={{
                   border: (theme) => `1px solid ${theme.palette.grey[300]}`,
