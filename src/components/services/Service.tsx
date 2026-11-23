@@ -24,7 +24,7 @@ export default function Service({ item }: { item: StandardServiceItem }) {
       whileHover={subtleHoverScale}
       initial="hidden"
       whileInView="visible"
-      sx={{ maxWidth: "30rem" }}
+      sx={{ maxWidth: "30rem", position: "relative", overflow: "visible" }}
     >
       <Box
         sx={{
