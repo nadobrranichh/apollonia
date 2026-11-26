@@ -10,12 +10,13 @@ import ArrowBackIosIcon from "@mui/icons-material/ArrowBackIos";
 import { useTranslation } from "react-i18next";
 import MarkdownRenderer from "../components/MarkdownRenderer";
 import { SectionBox } from "../components/SectionBox";
+import LoadingBlock from "../components/LoadingBlock";
 
 export default function ShopItemPage() {
   const { t } = useTranslation();
   const params = useParams();
   const navigate = useNavigate();
-  const { data: products } = useQuery({
+  const { data: products, isPending } = useQuery({
     queryFn: fetchProducts,
     queryKey: ["products"],
   });
@@ -24,7 +25,7 @@ export default function ShopItemPage() {
     null;
 
   useEffect(() => {
-    if (!item) navigate("..");
+    if (!item && !isPending) navigate("..");
   }, [item]);
 
   return (
@@ -33,13 +34,14 @@ export default function ShopItemPage() {
         <ArrowBackIosIcon sx={{ fontSize: "1rem" }} />
         {t("item.back")}
       </Link>
-      {item && (
+      {item ? (
         <Box
           sx={{
             marginTop: "1.5rem",
             display: { xs: "flex", lg: "grid" },
             gridTemplateColumns: { lg: "1fr 1fr" },
             flexDirection: "column",
+            gap: { lg: "2rem" },
           }}
         >
           <Box sx={{ marginBottom: "1rem" }}>
@@ -56,6 +58,8 @@ export default function ShopItemPage() {
             <MarkdownRenderer>{item.description}</MarkdownRenderer>
           </Box>
         </Box>
+      ) : (
+        <LoadingBlock i18nKey="" height="50vh" />
       )}
     </SectionBox>
   );
