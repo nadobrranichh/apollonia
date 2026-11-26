@@ -274,7 +274,6 @@
   },
   "services": {
     "title": "Що ми пропонуємо",
-    "subtitle": "Відбілювання, чищення та невеликі фінішні штрихи - у вашому темпі.",
     "bookService": "Забронювати",
     "professionalTeethCleaning": {
       "title": "Професійна Чистка Зубів",
@@ -331,15 +330,15 @@
     "review": "відгук"
   },
   "shop": {
-    "title": "Магазин",
-    "viewMore": "Більше"
+    "title": "Магазин"
   },
-  "shopitem": {
-    "backToShop": "Назад до Магазину",
+  "item": {
+    "back": "Назад",
     "price": "Ціна",
     "quantity": "Кількість",
     "addToCart": "Додати в кошик",
-    "inCart": "У кошику"
+    "inCart": "У кошику",
+    "perItem": "за одиницю"
   },
   "cart": {
     "title": "Кошик",

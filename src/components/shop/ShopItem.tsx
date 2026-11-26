@@ -24,7 +24,7 @@ export default function ShopItem({
       whileHover={subtleHoverScale}
       whileTap={subtleTapScale}
       component={RouterLink}
-      to={`/shopitem/${item.id}`}
+      to={`item/${item.id}`}
       sx={{ textDecoration: "none", height: "100%" }}
     >
       <Card

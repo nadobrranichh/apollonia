@@ -5,11 +5,11 @@ import ShopItem from "../components/shop/ShopItem";
 import LoadingBlock from "../components/LoadingBlock";
 import ErrorBlock from "../components/ErrorBlock";
 import { useTranslation } from "react-i18next";
-import { useEffect } from "react";
 import { SectionBox } from "../components/SectionBox";
 import { useResponsiveHeadingVariant } from "../hooks/useResponsiveHeadingVariant";
 import { MotionBox } from "../motion/components";
 import { fade } from "../motion/variants";
+import { Outlet, useMatch } from "react-router-dom";
 
 export default function ShopPage() {
   const { t } = useTranslation();
@@ -31,12 +31,11 @@ export default function ShopPage() {
   });
 
   const headingVariant = useResponsiveHeadingVariant();
+  const isItemOpen = useMatch("/shop/item/:id");
 
-  useEffect(() => {
-    console.log(conversionRate);
-  }, [conversionRate]);
-
-  return (
+  return isItemOpen ? (
+    <Outlet />
+  ) : (
     <SectionBox component="main">
       <Typography variant={headingVariant}>{t("shop.title")}</Typography>
       {products && conversionRate && (
@@ -55,7 +54,7 @@ export default function ShopPage() {
           }}
         >
           {products
-            .toSorted((a, b) => a.id - b.id)
+            .filter((p) => !p.title.includes("Training"))
             .map((item) => (
               <ShopItem
                 key={item.id}

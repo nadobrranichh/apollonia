@@ -273,7 +273,6 @@
   },
   "services": {
     "title": "What we offer",
-    "subtitle": "Whitening, cleaning, and small finishing touches - all at your pace.",
     "bookService": "Book Now",
     "professionalTeethCleaning": {
       "title": "Professional Teeth Cleaning",
@@ -330,15 +329,15 @@
     "review": "review"
   },
   "shop": {
-    "title": "Shop",
-    "viewMore": "View More"
+    "title": "Shop"
   },
-  "shopitem": {
-    "backToShop": "Back to Shop",
+  "item": {
+    "back": "Back",
     "price": "Price",
     "quantity": "Quantity",
     "addToCart": "Add to Cart",
-    "inCart": "In cart"
+    "inCart": "In cart",
+    "perItem": "per item"
   },
   "cart": {
     "title": "Cart",

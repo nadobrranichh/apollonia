@@ -24,14 +24,14 @@ export default function ShopItemPage() {
     null;
 
   useEffect(() => {
-    if (!item) navigate("/shop");
+    if (!item) navigate("..");
   }, [item]);
 
   return (
     <SectionBox component="main" sx={{ padding: "3rem 1.8rem" }}>
-      <Link component={RouterLink} to="/shop" sx={{ textDecoration: "none" }}>
+      <Link component={RouterLink} to=".." sx={{ textDecoration: "none" }}>
         <ArrowBackIosIcon sx={{ fontSize: "1rem" }} />
-        {t("shopitem.backToShop")}
+        {t("item.back")}
       </Link>
       {item && (
         <Box

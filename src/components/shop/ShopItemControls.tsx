@@ -43,15 +43,16 @@ export default function ShopItemControls({ item }: { item: ProductType }) {
         flexDirection: "column",
         alignItems: "center",
         gap: "0.5rem",
+        mt: "1rem",
       }}
     >
       <Typography sx={{ ...servicePriceStyles, textAlign: "center" }}>
-        Price: ${Math.round((item.price_in_cents / 100) * rate) * quantity}{" "}
-        {currency}
+        {t("item.price")}: $
+        {Math.round((item.price_in_cents / 100) * rate) * quantity} {currency}
         <br />
         {item.max_quantity > 1 &&
           quantity > 1 &&
-          `($${Math.round((item.price_in_cents / 100) * rate)} ${currency} per item)`}
+          `($${Math.round((item.price_in_cents / 100) * rate)} ${currency} ${t("item.perItem")})`}
       </Typography>
       {item.max_quantity > 1 && (
         <Box sx={{ display: "flex", gap: "0.5rem" }}>
@@ -70,7 +71,7 @@ export default function ShopItemControls({ item }: { item: ProductType }) {
         onClick={() => addItem(item, quantity)}
         disabled={isInCart}
       >
-        {isInCart ? t("shopitem.inCart") : t("shopitem.addToCart")}
+        {isInCart ? t("item.inCart") : t("item.addToCart")}
       </MotionButton>
     </Box>
   );
