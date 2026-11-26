@@ -6,6 +6,7 @@
     "services": "Services",
     "reviews": "Reviews",
     "shop": "Shop",
+    "training": "Training",
     "cart": "Cart"
   },
   "home": {
@@ -330,6 +331,9 @@
   },
   "shop": {
     "title": "Shop"
+  },
+  "training": {
+    "title": "Training"
   },
   "item": {
     "back": "Back",

@@ -15,4 +15,8 @@ export const pagesList = [
     titleKey: "pages.shop",
     url: "shop",
   },
+  {
+    titleKey: "pages.training",
+    url: "training",
+  },
 ];

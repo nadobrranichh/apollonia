@@ -9,6 +9,7 @@ import CartPage from "../pages/CartPage.tsx";
 import CheckoutPage from "../pages/CheckoutPage.tsx";
 import PaymentResultPage from "../pages/PaymentResultPage.tsx";
 import MethodPage from "../pages/MethodPage.tsx";
+import TrainingPage from "../pages/TrainingPage.tsx";
 
 export const router = createBrowserRouter([
   {
@@ -31,6 +32,11 @@ export const router = createBrowserRouter([
       {
         path: "shop",
         element: <ShopPage />,
+        children: [{ path: "item/:id", element: <ShopItemPage /> }],
+      },
+      {
+        path: "training",
+        element: <TrainingPage />,
         children: [{ path: "item/:id", element: <ShopItemPage /> }],
       },
       { path: "cart", element: <CartPage /> },
