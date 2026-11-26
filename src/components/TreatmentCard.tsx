@@ -78,7 +78,7 @@ export default function TreatmentCard({
                 color: (theme) => theme.palette.grey[500],
               }}
             >
-              &bull; {time}.
+              &bull; {time}
             </Box>
           </Typography>
         ) : (

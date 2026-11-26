@@ -10,15 +10,19 @@ import MotionButton from "../motion/components/MotionButton";
 import { useTranslation } from "react-i18next";
 import type { TreatmentCardProps } from "../types";
 import { treatmentsAssets, accesoriesAssets } from "../lists/treatmentsAssets";
+import { servicesList } from "../lists/servicesList";
+import type { StandardServiceItem } from "../types/listsTypes";
 
 export default function HomePage() {
   const headingVariant = useResponsiveHeadingVariant();
   const smallHeadingVariant = useResponsiveHeadingVariant("small");
   const { t } = useTranslation();
 
-  const treatments = t("home.treatments.cards", {
-    returnObjects: true,
-  }) as TreatmentCardProps[];
+  const treatments = [
+    servicesList[1],
+    servicesList[0],
+    servicesList[4],
+  ] as StandardServiceItem[];
   const accessories = t("home.accesories.cards", {
     returnObjects: true,
   }) as TreatmentCardProps[];
@@ -58,14 +62,14 @@ export default function HomePage() {
               placeItems: "center",
             }}
           >
-            {treatments.map((t, i) => (
+            {treatments.map((s, i) => (
               <TreatmentCard
                 key={i}
                 imageSrc={treatmentsAssets[i].imageSrc}
-                title={t.title}
-                description={t.description}
-                price={t.price}
-                time={t.time}
+                title={t(`${s.i18nKey}.title`)}
+                description={t(`${s.i18nKey}.description`)}
+                price={s.price.toString()}
+                time={t("home.treatments.duration")}
               />
             ))}
           </Box>

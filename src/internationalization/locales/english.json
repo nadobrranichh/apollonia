@@ -47,7 +47,7 @@
       "button": "Read the full method"
     },
     "quote": {
-      "text": "Over the years, I’ve worked with nearly every teeth whitening system available, and none of them gave my clients both beautiful results and zero sensitivity. So I had to create my own: Painless Whitening.",
+      "text": "Over the years, I’ve worked with nearly every teeth whitening system, and none of them gave my clients both beautiful results and zero sensitivity. So I had to create my own: Painless Whitening.",
       "name": "Nataliia Shchepaniak",
       "position": "Founder, Lead Hygienist"
     },
@@ -56,26 +56,7 @@
       "titleSpan": "signature",
       "title2": "treatments:",
       "subtitle": "Designed for brighter smiles with comfort, precision, and lasting results.",
-      "cards": [
-        {
-          "title": "Painless Teeth Whitening Treatment",
-          "description": "LED whitening with red light therapy (anti inflammatory), gum protection and anti-sensitivity dental grade materials (fluoride and hydroxyapatite).",
-          "duration": "70 MIN.",
-          "price": "$165"
-        },
-        {
-          "title": "Professional Teeth Cleaning",
-          "description": "Ultrasonic scaling followed by manual scaling and polishing.Add-ons as per client request: air polishing, AirFlow cleaning and fluoride.",
-          "duration": "70 MIN.",
-          "price": "$165"
-        },
-        {
-          "title": "White Spot Lesions Removal",
-          "description": "Icon® Infiltration Concept is used for the microinvasive treatment of white dental lesions. In one patient visit, and with no drilling, Icon® can arrest the progression of early enamel white spot caries-like lesions (demineralization).",
-          "duration": "70 MIN.",
-          "price": "$80"
-        }
-      ],
+      "duration": "70 MIN.",
       "explore": "Explore"
     },
     "accesories": {
@@ -296,8 +277,8 @@
     "bookService": "Book Now",
     "professionalTeethCleaning": {
       "title": "Professional Teeth Cleaning",
-      "description": "Ultrasonic scaling followed by manual scaling and polishing.Add-ons as per client request: air polishing, AirFlow cleaning and fluoride.",
-      "priceComment": "without insurance"
+      "description": "AirFlow polishing followed by ultrasonic and manual scaling. Periodontal exam is included.",
+      "priceComment": "(if you don't have a dental insurance)"
     },
     "painlessTeethWhiteningTreatment": {
       "title": "Painless Teeth Whitening Treatment",
