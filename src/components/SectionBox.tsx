@@ -6,8 +6,8 @@ import { fade } from "../motion/variants";
 import { useMediaQuery } from "@mui/material";
 
 const StyledBox = styled(Box)(({ theme }) => ({
-  paddingLeft: "1.8rem",
-  paddingRight: "1.8rem",
+  paddingLeft: "1.3rem",
+  paddingRight: "1.3rem",
   [theme.breakpoints.up("xl")]: {
     paddingLeft: "15rem",
     paddingRight: "15rem",
