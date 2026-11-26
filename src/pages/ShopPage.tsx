@@ -64,8 +64,8 @@ export default function ShopPage() {
             ))}
         </MotionBox>
       )}
-      {isLoading && <LoadingBlock i18nKey="products" height="50vh" light />}
-      {isError && <ErrorBlock message={error.message} height="50vh" light />}
+      {isLoading && <LoadingBlock i18nKey="products" height="50vh" />}
+      {isError && <ErrorBlock message={error.message} height="50vh" />}
     </SectionBox>
   );
 }

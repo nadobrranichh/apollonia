@@ -459,7 +459,8 @@
   },
   "loading": {
     "reviews": "Loading reviews",
-    "products": "Loading products"
+    "products": "Loading products",
+    "default": "Loading"
   },
   "error": "An error occured!"
 }

@@ -1,4 +1,4 @@
-import { Box, Typography } from "@mui/material";
+import { Box, Typography, useTheme } from "@mui/material";
 import LoadingSpinnerIcon from "../assets/spinner-svgrepo-com.svg";
 import LoadingSpinnerIconLight from "../assets/spinner-light-svgrepo-com.svg";
 import ImageBox from "./ImageBox";
@@ -8,14 +8,13 @@ import { useEllipsis } from "../hooks/useEllipsis";
 export default function LoadingBlock({
   i18nKey,
   height = "auto",
-  light = false,
 }: {
   i18nKey: string;
   height?: number | string;
-  light?: boolean;
 }) {
   const { t } = useTranslation();
   const ellipsis = useEllipsis();
+  const theme = useTheme();
 
   return (
     <Box
@@ -29,7 +28,11 @@ export default function LoadingBlock({
       }}
     >
       <ImageBox
-        src={light ? LoadingSpinnerIconLight : LoadingSpinnerIcon}
+        src={
+          theme.palette.mode === "light"
+            ? LoadingSpinnerIcon
+            : LoadingSpinnerIconLight
+        }
         alt=""
         sx={{
           "@keyframes spin": {
@@ -49,10 +52,12 @@ export default function LoadingBlock({
         component="h3"
         sx={{
           color: (theme) =>
-            light ? theme.palette.text.primary : theme.palette.text.secondary,
+            theme.palette.mode === "light"
+              ? theme.palette.text.primary
+              : theme.palette.text.secondary,
         }}
       >
-        {t(`loading.${i18nKey}`)}
+        {i18nKey.length > 0 ? t(`loading.${i18nKey}`) : t("loading.default")}
         {ellipsis}
       </Typography>
     </Box>
