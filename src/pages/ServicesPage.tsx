@@ -17,9 +17,6 @@ export default function ServicesPage() {
   return (
     <SectionBox component="main">
       <Typography variant={headingVariant}>{t("services.title")}</Typography>
-      <Typography sx={{ marginBottom: "2rem" }}>
-        {t("services.subtitle")}
-      </Typography>
       <Stack spacing={3} sx={{ marginBottom: "2rem", alignItems: "center" }}>
         {servicesList.map((s) => {
           return s.type === "standard" ? (
