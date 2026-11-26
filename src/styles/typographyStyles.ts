@@ -1,4 +1,4 @@
-import { type Theme } from "@mui/material/styles";
+import { alpha, type Theme } from "@mui/material/styles";
 
 export const secondaryFont = {
   fontFamily: "Montserrat, Arial",
@@ -22,10 +22,26 @@ export const captionStyles = {
 
 export const servicePriceStyles = {
   ...secondaryFont,
-  textAlign: "end",
   color: (theme: Theme) =>
     theme.palette.mode === "light" ? "secondary.dark" : "secondary.light",
   fontWeight: "bold",
+  fontSize: "1.7rem",
+  lineHeight: 1,
+};
+
+export const priceCommentStyles = {
+  ...secondaryFont,
+  fontWeight: "bold",
+  lineHeight: 1,
+  fontSize: { xs: "0.9rem", sm: "1rem" },
+  textAlign: "center",
+  width: "100%",
+  color: (theme: Theme) =>
+    theme.palette.mode === "light" ? "secondary.dark" : "secondary.light",
+  bgcolor: (theme: Theme) => alpha(theme.palette.secondary.main, 0.2),
+  borderRadius: "0.6rem",
+  py: "0.5rem",
+  mt: "0.3rem",
 };
 
 export const descriptionStyles = {

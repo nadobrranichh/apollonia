@@ -35,6 +35,13 @@ const componentsOverrides: Components<Theme> = {
           theme.palette.mode === "light"
             ? theme.palette.secondary.dark
             : theme.palette.secondary.light,
+        transition: "all 0.3s",
+        "&:hover": {
+          scale: "102%",
+        },
+        "&:active": {
+          scale: "98%",
+        },
       }),
       contained: ({ theme }) => ({
         background: `linear-gradient(90deg, ${theme.palette.secondary.main}, ${theme.palette.secondary.dark})`,
