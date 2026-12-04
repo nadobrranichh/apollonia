@@ -1,13 +1,13 @@
-import WhiteningTrayImg from "../assets/whitening-tray-cropped.png";
+import WhiteningTrayImg from "../assets/whitening-tray.png";
 import SportsguardImg from "../assets/sportsguard.png";
-import type { ServiceItem } from "../types/listsTypes";
+import type { StandardServiceItem } from "../types/listsTypes";
 
 //for future reference:
 // it's fine to keep this list on the front-end.
 // if I do decide to move it to the database, I can still leave the imageStyles(and maybe image too) property in here
 // since it doesn't really make sense to store it on the db
 
-export const servicesList: ServiceItem[] = [
+export const servicesList: StandardServiceItem[] = [
   {
     id: 1,
     type: "standard",
@@ -29,19 +29,6 @@ export const servicesList: ServiceItem[] = [
   {
     id: 3,
     type: "standard",
-    i18nKey: "services.teethWhiteningMaintenanceSession",
-    price: import.meta.env.VITE_SERVICE_MAINTENANCE_SESSION_PRICE,
-  },
-  { id: 4, type: "gems" },
-  {
-    id: 5,
-    type: "standard",
-    i18nKey: "services.whiteSpotLesionsRemoval",
-    price: import.meta.env.VITE_SERVICE_LESIONS_REMOVAL_PRICE,
-  },
-  {
-    id: 6,
-    type: "standard",
     i18nKey: "services.customTeethWhiteningTrays",
     price: import.meta.env.VITE_SERVICE_TRAYS_PRICE,
     image: WhiteningTrayImg,
@@ -54,7 +41,19 @@ export const servicesList: ServiceItem[] = [
     },
   },
   {
-    id: 7,
+    id: 4,
+    type: "standard",
+    i18nKey: "services.teethWhiteningMaintenanceSession",
+    price: import.meta.env.VITE_SERVICE_MAINTENANCE_SESSION_PRICE,
+  },
+  {
+    id: 5,
+    type: "standard",
+    i18nKey: "services.whiteSpotLesionsRemoval",
+    price: import.meta.env.VITE_SERVICE_LESIONS_REMOVAL_PRICE,
+  },
+  {
+    id: 6,
     type: "standard",
     i18nKey: "services.sportsguard",
     price: import.meta.env.VITE_SERVICE_SPORTSGUARD_PRICE,

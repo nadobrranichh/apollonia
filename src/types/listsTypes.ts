@@ -6,10 +6,3 @@ export type StandardServiceItem = {
   image?: string;
   imageStyles?: {};
 };
-
-export type GemServiceItem = {
-  id: number;
-  type: string;
-};
-
-export type ServiceItem = StandardServiceItem | GemServiceItem;

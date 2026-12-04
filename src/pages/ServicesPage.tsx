@@ -5,9 +5,9 @@ import GemService from "../components/services/GemService";
 import { captionStyles, descriptionStyles } from "../styles/typographyStyles";
 import { SectionBox } from "../components/SectionBox";
 import { useResponsiveHeadingVariant } from "../hooks/useResponsiveHeadingVariant";
-import type { StandardServiceItem } from "../types/listsTypes";
 import MotionButton from "../motion/components/MotionButton";
 import { useTranslation } from "react-i18next";
+import { Fragment } from "react/jsx-runtime";
 
 export default function ServicesPage() {
   const headingVariant = useResponsiveHeadingVariant();
@@ -18,13 +18,12 @@ export default function ServicesPage() {
     <SectionBox component="main">
       <Typography variant={headingVariant}>{t("services.title")}</Typography>
       <Stack spacing={3} sx={{ marginBottom: "2rem", alignItems: "center" }}>
-        {servicesList.map((s) => {
-          return s.type === "standard" ? (
-            <Service item={s as StandardServiceItem} key={s.id} />
-          ) : (
-            <GemService key={s.id} />
-          );
-        })}
+        {servicesList.map((s) => (
+          <Fragment key={s.id}>
+            <Service item={s} />
+            {s.id === 3 && <GemService />}
+          </Fragment>
+        ))}
       </Stack>
 
       <SectionBox>
