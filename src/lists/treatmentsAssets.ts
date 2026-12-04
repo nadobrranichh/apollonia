@@ -3,7 +3,7 @@ import LesionsRemovalImg from "../assets/lesions-removal.webp";
 import TeethCleaningImg from "../assets/teeth-cleaning.webp";
 import SwarovskiCrystalsImg from "../assets/tooth-gems.png";
 import GoldenToothGemsImg from "../assets/golden-tooth-gems.png";
-import WhiteningTrayImg from "../assets/whitening-tray-cropped.png";
+import WhiteningTrayImg from "../assets/whitening-tray.png";
 import SportsguardImg from "../assets/sportsguard.png";
 
 export const treatmentsAssets = [

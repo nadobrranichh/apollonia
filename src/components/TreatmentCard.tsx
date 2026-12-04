@@ -56,7 +56,7 @@ export default function TreatmentCard({
           ) : (
             <ImageBox
               src={imageSrc}
-              height="7.5rem"
+              height="8rem"
               sx={{
                 filter: (theme) =>
                   `drop-shadow(0 0 2rem ${theme.palette.grey[600]})`,
@@ -83,7 +83,7 @@ export default function TreatmentCard({
           </Typography>
         ) : (
           <Typography variant="body2" sx={secondaryFont}>
-            {price}
+            ${price}
           </Typography>
         )}
 

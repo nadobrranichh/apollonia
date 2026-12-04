@@ -21,11 +21,22 @@ export default function HomePage() {
   const treatments = [
     servicesList[1],
     servicesList[0],
-    servicesList[4],
+    servicesList[5],
   ] as StandardServiceItem[];
-  const accessories = t("home.accesories.cards", {
-    returnObjects: true,
-  }) as TreatmentCardProps[];
+
+  const accessories = [
+    ...(t("home.accesories.cards", {
+      returnObjects: true,
+    }) as TreatmentCardProps[]),
+    {
+      ...servicesList[2],
+      ...t(servicesList[2].i18nKey, { returnObjects: true }),
+    },
+    {
+      ...servicesList[5],
+      ...t(servicesList[5].i18nKey, { returnObjects: true }),
+    },
+  ] as TreatmentCardProps[];
 
   return (
     <Box component="main">
