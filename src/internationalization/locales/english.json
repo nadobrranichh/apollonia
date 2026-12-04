@@ -56,7 +56,7 @@
       "title1": "Our",
       "titleSpan": "signature",
       "title2": "treatments:",
-      "subtitle": "Designed for brighter smiles with comfort, precision, and lasting results.",
+      "subtitle": "Designed for a brighter smile with comfort and lasting results.",
       "duration": "60 MIN.",
       "explore": "Explore"
     },
@@ -68,17 +68,7 @@
         {
           "title": "Tooth gems",
           "description": "Swarovski crystals and 18K tooth gems available for temporary (2-7 days) and semi-permanent (3-12 months) application. The procedure is done with no drilling. Gems are applied with dental bond and composite resin. Can be polished off any time as needed. +$20 for each additional gem.",
-          "price": "$40-90"
-        },
-        {
-          "title": "Custom Whitening Trays",
-          "description": "Designed to hold a whitening gel against your teeth, helping to lighten stains and discoloration.",
-          "price": "$200"
-        },
-        {
-          "title": "Sportsguard",
-          "description": "Custom fit protective device worn over the teeth — typically covering the upper teeth — to safeguard the mouth from injuries during sports and physical activities.",
-          "price": "$220"
+          "price": "40-90"
         }
       ]
     },
@@ -99,7 +89,7 @@
   },
   "visit": {
     "title": "Where to find us",
-    "subtitle": "Your smile deserves a space designed around you. Come visit us and discover our treatments in person.",
+    "subtitle": "Come visit us and discover our treatments in person.",
     "contact": {
       "address": {
         "label": "ADDRESS:",
@@ -277,7 +267,7 @@
     "bookService": "Book Now",
     "professionalTeethCleaning": {
       "title": "Professional Teeth Cleaning",
-      "description": "AirFlow polishing followed by ultrasonic and manual scaling. Periodontal exam is included.",
+      "description": "AirFlow polishing followed by ultrasonic and manual scaling + periodontal exam.",
       "priceComment": "(if you don't have a dental insurance)"
     },
     "painlessTeethWhiteningTreatment": {
@@ -285,8 +275,8 @@
       "description": "LED whitening with red light therapy (anti inflammatory), gum protection and anti-sensitivity dental grade materials (fluoride and hydroxyapatite). 2 applications 15 min each will get you 8-10 shades whiter. Recommended for yellowish-white teeth to achieve white results."
     },
     "teethWhiteningMaintenanceSession": {
-      "title": "Teeth Whitening 3-6 Months Maintenance Session",
-      "description": "Quick maintenance session recommended 3-6 months after initial whitening (35-40mins)."
+      "title": "Teeth Whitening 3-4 Months Maintenance Session",
+      "description": "Quick maintenance session recommended 3-4 months after initial whitening (35-40mins)."
     },
     "whiteSpotLesionsRemoval": {
       "title": "White Spot Lesions Removal",
@@ -309,7 +299,7 @@
     },
     "customTeethWhiteningTrays": {
       "title": "Custom Teeth Whitening Trays",
-      "description": "Designed to hold a whitening gel against your teeth, helping to lighten stains and discoloration"
+      "description": "Comes with a FREE Apollonia At-Home Whitening Kit (10 applications + mini LED Lamp). Trays are an ideal option for maintaining your teeth white every 1-2 months after that in-office whitening. Custom trays are fabricated by a dental technician in a lab using a mold of your teeth."
     },
     "sportsguard": {
       "title": "Sportsguard",
